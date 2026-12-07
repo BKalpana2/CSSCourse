@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Accessible Form</title>
+</head>
+<body>
+    <h2>Contact Form</h2>
+
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" required
+               aria-describedby="nameError">
+
+        <p id="nameError" aria-live="polite">
+            <!-- Name error message appears here -->
+        </p>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required
+               aria-describedby="emailError">
+
+        <p id="emailError" aria-live="polite">
+            <!-- Email error message appears here -->
+        </p>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
